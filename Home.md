@@ -1,15 +1,12 @@
-const electron = require("electron") //electron 불러오기
-const MakeHTML= require("./local_modules/html-builder") //자체 모듈 엔트리 구동용 html 코드 불러오기
-const Builder = require("./local_modules/builder") //자체 모듈 엔트리 구동용 electron 코드 불러오기
-
-const file = "./index.html"; //엔트리 구동용 html의 파일 위치를 지정합니다.
+### MakeHTML 사용방법
 MakeHTML.html("https://playentry.org/iframe/614604f17fe742d742af0bf4", file)
-//엔트리 URL을 file(./index.html)에 알맞게 작성하여 html의 형식에 맞게 코드를 구성합니다.
-//순서대로 엔트리 iframe링크, 파일위치 입니다.
 
+첫번째 줄에는 Entry iframe링크를 넣어주시고, 두번째는 파일 경로를 넣어주시면 됩니다!
+![](https://media.discordapp.net/attachments/979383088591298650/987668729519296603/unknown.png?width=1692&height=936)
+
+### Builder 사용법
 Builder.information("제목", "./local_modules/entry.png",file)
-//프로그램의 제목("제목")을 지정하고, 아이콘의 사진을 정해 file(./index.html)과 electron을 구성시킵니다.
-//순서대로 제목, 아이콘위치, 파일위치 입니다.
+첫번째 줄에는 제목을 넣어주시고, 두번째 줄에는 아이콘을 넣어주세요. 마지막 줄에는 MakeHTML에서 입력했던 파일경로를 똑같이 입력해주시면 됩니다!
 
 현재 local_modules에 기본으로 존재하는 이미지는 2개입니다
 1. err.png
