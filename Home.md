@@ -1,3 +1,4 @@
+**경고. 👎 이 위키는 구형버전 1.1기준에서 제작되었습니다. 곧 최신버전으로 수정하겠습니다.**
 # MakeHTML 사용방법
 MakeHTML.html("https://playentry.org/iframe/614604f17fe742d742af0bf4", file)
 
